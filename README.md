@@ -34,9 +34,9 @@ Predict on test data, plot actual vs. predicted prices.
 
 ## PROGRAM
 
-### Name:Ragul.K
+### Name:Thenamizhthan V
 
-### Register Number:212224040258
+### Register Number:212225240175
 
 ```
 import numpy as np
